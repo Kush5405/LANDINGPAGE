@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SECURE DATA MIRROR // INTERCEPT</title>
+    <style>
+        body {
+            background-color: #000000;
+            color: #ffffff;
+            font-family: 'Courier New', Courier, monospace;
+            padding: 30px;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            min-height: 100vh;
+        }
+        .terminal-container {
+            width: 100%;
+            max-width: 800px;
+            background-color: #070707;
+            border: 1px solid #1a1a1a;
+            border-radius: 5px;
+            padding: 20px;
+            box-shadow: 0 0 20px rgba(0, 150, 255, 0.05);
+        }
+        .prompt {
+            color: #0088ff;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        .input-line {
+            display: flex;
+            align-items: center;
+            margin-top: 10px;
+        }
+        .input-line span {
+            color: #ff3333;
+            margin-right: 10px;
+            font-weight: bold;
+        }
+        input[type="text"] {
+            background: transparent;
+            border: none;
+            color: #ffffff;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 16px;
+            width: 80%;
+            outline: none;
+            text-transform: uppercase;
+        }
+        .decrypted-content {
+            display: none;
+            margin-top: 30px;
+            border-top: 1px dashed #333;
+            padding-top: 20px;
+            line-height: 1.6;
+            color: #cccccc;
+            max-height: 60vh;
+            overflow-y: auto;
+        }
+        h2, h3 {
+            color: #ffffff;
+            border-bottom: 1px solid #222;
+            padding-bottom: 5px;
+        }
+        .error-msg {
+            color: #ff3333;
+            display: none;
+            margin-top: 10px;
+        }
+        .hidden-link {
+            display: block;
+            margin-top: 40px;
+            color: #0088ff;
+            text-decoration: none;
+            text-align: center;
+            font-weight: bold;
+            border: 1px solid #0088ff;
+            padding: 10px;
+            border-radius: 4px;
+            transition: all 0.3s;
+        }
+        .hidden-link:hover {
+            background-color: #0088ff;
+            color: #000000;
+        }
+    </style>
+</head>
+<body>
+
+<div class="terminal-container">
+    <div class="prompt">> ACCESS SECURE NETWORK CORE...<br>> STATUS: ENCRYPTED DATA VECTOR LOCKED.<br><br>ENTER PROTOCOL KEY TO DECRYPT SECURE VECTOR.</div>
+    
+    <div class="input-line">
+        <span>SYS_REQ:</span>
+        <input type="text" id="terminalInput" placeholder="TYPE KEY HERE..." autofocus autocomplete="off">
+    </div>
+    
+    <div class="error-msg" id="errorMsg">> ERROR: INVALID PROTOCOL KEY. RE-ROUTING TRACKING VECTOR...</div>
+
+    <!-- Hidden Chapters Content -->
+    <div class="decrypted-content" id="decryptedContent">
+        <h2>Chapter 1: The Anatomy of a Disease</h2>
+        <p>Humanity is a disease. And Karan Padmaacharya used to be the fool trying to cure it.[cite: 1]</p>
+        <p>The tropical jungle night was an oppressive canvas of mud, suffocating humidity, and heavy, high-contrast shadows that swallowed everything whole.[cite: 1] Around Karan’s feet, several bloody bodies lay scattered across the muck, their lives drained into the dirt.[cite: 1] He moved through the center of the devastation like a phantom—a massive, imposing silhouette melting into the dark, with only the faint, cold glint of his tactical gear betraying his existence.[cite: 1]</p>
+        <p>A wet, mangled hand reached up from the mud in absolute agony, fingers twitching blindly for salvation.[cite: 1] Karan didn't look down with pity.[cite: 1] He simply brought his heavy tactical boot down hard onto the man’s wrist, pinning him effortlessly to the earth.[cite: 1] Above them, hovering silently within the dense canopy of the trees, a high-tech ShastraBhandaar drone watched, its red camera eye glowing down like a miniature, unblinking crimson sun.[cite: 1]</p>
+        <p><em>They think kindness is a virtue. They don't realize it’s just a cage.[cite: 1]</em></p>
+        <p>Karan leaned down into the faint light filtering through the leaves, forcing the survivor to look into his cold, unblinking eyes.[cite: 1] There were no glasses, no corporate softness left on his face anymore—just a hardened, hollow stare.[cite: 1] His fingers wrapped around the handle of a combat knife already embedded deep in the man's arm, and with a slow, ruthless twist, he began to pull it upward, skinning him alive.[cite: 1] The man's face twisted into a mask of absolute terror, sweat and tears mingling with the filth on his skin.[cite: 1]</p>
+        <p>"Pls let me go... spare me..." the mercenary groaned, his voice cracking as he slipped desperately into frantic Hindi.[cite: 1] "<em>Haath jodhta hu m, jaane do mujhe...</em> I have a wife and two kids..."[cite: 1]</p>
+        <p>A wife. Two kids.[cite: 1]</p>
+        <p>Before the man could finish the plea, Karan violently thrust the handle and blade deep into his mouth, instantly cutting off his screams.[cite: 1] His face was inches from the victim's, completely devoid of mercy.[cite: 1]</p>
+        <p>"Wife?" Karan whispered, his voice a jagged rasp.[cite: 1] "I had a wife. And they took her."[cite: 1] He leaned closer, watching the last panic flicker in the dying man's pupils.[cite: 1] "You wanna know what happened to them? Let me tell you."[cite: 1]</p>
+        
+        <!-- HIDDEN ACCESS LINK TO E-BOOK -->
+        <a href="https://www.royalroad.com/fiction/174526/cannibal-the-optimized-vigilante-part-1" class="hidden-link" target="_blank">> CRITICAL PROTOCOL EXCEEDED // DOWNLOAD FULL ASSET DOSSIER NOW</a>
+    </div>
+</div>
+
+<script>
+    const terminalInput = document.getElementById('terminalInput');
+    const decryptedContent = document.getElementById('decryptedContent');
+    const errorMsg = document.getElementById('errorMsg');
+
+    terminalInput.addEventListener('keypress', function (e) {
+        if (e.key === 'Enter') {
+            const inputVal = terminalInput.value.trim().toUpperCase();
+            
+            if (inputVal === 'MANNI' || inputVal === 'CANNIBAL') {
+                errorMsg.style.display = 'none';
+                decryptedContent.style.display = 'block';
+                terminalInput.disabled = true;
+                document.querySelector('.input-line').style.display = 'none';
+                decryptedContent.scrollTop = 0;
+            } else {
+                decryptedContent.style.display = 'none';
+                errorMsg.style.display = 'block';
+                terminalInput.value = '';
+            }
+        }
+    });
+</script>
+
+</body>
+</html>
